@@ -46,6 +46,7 @@ Contributions most welcome.
 - [EasyChat AI](https://easychat-ai.app) - Native Windows app using the latest Windows 11 design lanquage.
 - [pgMagic](https://pgmagic.app) - macOS app that lets you query your PostgreSQL database using natural language. ($)
 - [Atua](https://atua.app) - macOS app to use ChatGPT in any app. ($)
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ## Web apps
 
